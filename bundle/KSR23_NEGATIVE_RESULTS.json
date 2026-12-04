@@ -1,0 +1,40 @@
+{
+  "schema": "cain42.ksr23.negative-results.v1",
+  "generated_at": "2026-12-02T12:26:50Z",
+  "count": 4,
+  "items": [
+    {
+      "id": "H19",
+      "source": "preregistered_hypothesis",
+      "name": "LIVE_CLAUDE_PYTHON_ALGORITHM_INVENTION_BEATS_FROZEN",
+      "status": "NOT_SUPPORTED",
+      "pooled_mean_diff": 0.0,
+      "holm_p": 1.0,
+      "note": "Preserved honestly per KSR-23 preregistration."
+    },
+    {
+      "id": "H20",
+      "source": "preregistered_hypothesis",
+      "name": "LIVE_CLAUDE_TRINITY_RSI_BEATS_ONESHOT_AND_BLIND3X",
+      "status": "NOT_SUPPORTED",
+      "pooled_mean_diff": 0.083333,
+      "holm_p": 0.3388006961962016,
+      "note": "Preserved honestly per KSR-23 preregistration."
+    },
+    {
+      "id": "H24",
+      "source": "preregistered_hypothesis",
+      "name": "ADVERSARIAL_EVALUATOR_13_OF_13",
+      "status": "NOT_SUPPORTED",
+      "pooled_mean_diff": null,
+      "holm_p": null,
+      "note": "Preserved honestly per KSR-23 preregistration."
+    },
+    {
+      "id": "NEG-EXT-REPRO-0",
+      "source": "external_validation",
+      "name": "ZERO_EXTERNAL_REPRODUCTIONS",
+      "note": "All runs executed on one host by FIRME AI CORPORATION. Same-team replay passed 100%; external independent reproduction remains PENDING (0 completed)."
+    }
+  ]
+}

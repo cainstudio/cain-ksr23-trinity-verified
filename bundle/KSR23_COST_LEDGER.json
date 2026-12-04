@@ -1,0 +1,10 @@
+{
+  "schema": "cain42.ksr23.cost-ledger.v1",
+  "generated_at": "2026-12-02T12:26:50Z",
+  "organization": "FIRME AI CORPORATION",
+  "provider": "Anthropic",
+  "model": "claude-sonnet-5-5",
+  "paid_api_hard_cap_usd": 2.0,
+  "paid_api_spend_usd": 0.64562,
+  "local_runtime_seconds": 712.85
+}

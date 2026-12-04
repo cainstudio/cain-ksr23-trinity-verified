@@ -1,0 +1,245 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+5 0 obj
+<< /Length 5330 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-23: Trinity-Verified Supreme RSI Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.05 g BT /F2 16.0 Tf 1 0 0 1 54.0 730.0 Tm (CAIN-42 KSR-23: Trinity-Verified Supreme Recursive) Tj ET
+0.05 g BT /F2 16.0 Tf 1 0 0 1 54.0 710.0 Tm (Self-Improvement -- Stratified Multi-Operator) Tj ET
+0.05 g BT /F2 16.0 Tf 1 0 0 1 54.0 690.0 Tm (Discovery, ZPD Curriculum, 5-Partition Causal Memory,) Tj ET
+0.05 g BT /F2 16.0 Tf 1 0 0 1 54.0 670.0 Tm (and Live Claude Sonnet 5.5 RSI) Tj ET
+0.30 G 1.0 w 54 653.0 m 558 653.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 634.0 Tm (Organization: FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 621.2 Tm (System: CAIN-42) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 608.4 Tm (Mission: KSR-23 \(KSR-23-TRINITY-VERIFIED-SUPREME-RSI\)) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 595.6 Tm (Authors: Vincent Noriega and Co-Founders \(FIRME AI CORPORATION\)) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 582.8 Tm (Date: 2026-12-02) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 570.0 Tm (Public Scientific Status: AGI: NOT ESTABLISHED  |  RSI: EXPERIMENTAL  |  LEVEL E: NOT) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 557.2 Tm (ESTABLISHED) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 544.4 Tm (External Reproductions: 0 \(EXTERNAL_REPRODUCTION_PENDING\)) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 531.6 Tm (Preregistration Freeze SHA-256:) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 518.8 Tm (e7cb5ea11e528761cbfeb09e802a62eb9e99cf0690654af8c17fdf68bd8aa0a2) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 506.0 Tm (Live Anthropic Spend: $0.645620 USD \(claude-sonnet-5-5, hard cap $2.00\)) Tj ET
+0.70 G 0.7 w 54 490.2 m 558 490.2 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 463.2 Tm (Abstract) Tj ET
+0.80 G 0.5 w 54 450.2 m 558 450.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 431.2 Tm (We present CAIN-42 KSR-23, engineered to resolve every architectural, algorithmic, and) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 418.4 Tm (experimental bottleneck exposed by KSR-22 \(OMEGA-000001637 ALLOWED\) and audited end-to-) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 405.6 Tm (end by CAIN-42's production verification trinity \(FALSEWORK cainwitness, KEYSTONE Guard,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 392.8 Tm (and PROOFLOOP bwrap --unshare-all sandboxed execution\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 374.0 Tm (KSR-23 introduces seven principled fixes under strict zero-leak CostMeter accounting:) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 361.2 Tm (\(1\) amortized gap-triggered structural AST discovery; \(2\) frequency-ranked stratified) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 348.4 Tm (multi-operator quota interleaving eliminating composition starvation; \(3\) a) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 335.6 Tm (prerequisite-gated Zone of Proximal Development \(ZPD\) curriculum with automatic post-) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 322.8 Tm (shift re-bootstrapping; \(4\) cumulative procedural archiving driving second-order G1 -> G7) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 310.0 Tm (improver efficacy; \(5\) causal/semantic memory operator routing with 100%) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 297.2 Tm (poison/obsolescence purging; \(6\) exact unfiltered 64/32/32 denominators with zero hash) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 284.4 Tm (overlaps; and \(7\) full-budget non-recursive controls \(NR_MATCHED, NR_2X\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 265.6 Tm (Across 64 confirmatory worlds \(two independent cryptographic salts Alpha & Beta, n = 32) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 252.8 Tm (each\), 7 sequential generations, 13 experimental arms, 2 unseen zero-shot transfer) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 240.0 Tm (domains \(Reversible Boolean Circuits & 4x8 Torus Grid Automata\), and Track 2 live) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 227.2 Tm (Anthropic Claude Sonnet 5.5 RSI \($0.645620 total spend\):) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 208.4 Tm (* Track 1 Primary Capability \(64 worlds\): KSR23_FULL reached 0.5557 vs Frozen KSR-21) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 195.9 Tm (  0.2285 \(H01 +0.3271, Holm p = 7.15e-25, SUPPORTED\), Strong Fixed Library 0.3267 \(H02) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 183.4 Tm (  +0.2290, SUPPORTED\), Random Invention 0.3044 \(H03, SUPPORTED\), Human Baseline 0.2361) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 170.9 Tm (  \(H04, SUPPORTED\), Non-Recursive Matched 0.3298 \(H06, SUPPORTED\), and Non-Recursive) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 158.4 Tm (  2x Compute 0.3616 \(H07, SUPPORTED\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 145.9 Tm (* Second-Order G7 ? G1 Improver Efficacy \(H08\): Frozen Generation-7 improver snapshots) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 133.4 Tm (  tested from identical fresh L0 beat Generation-1 snapshots by +0.0984 \(Holm p =) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 120.9 Tm (  1.34e-11, SUPPORTED\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 108.4 Tm (* Zero-Shot Cross-Domain Transfer: Unseen Domain B Boolean Circuits delta vs frozen =) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 95.9 Tm (  +0.0471 \(H15: SUPPORTED\); Unseen Domain C Grid Automaton delta vs frozen = +0.0684) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 1 of 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5696 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-23: Trinity-Verified Supreme RSI Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 734.0 Tm (  \(H16: SUPPORTED\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 721.5 Tm (* Track 2 Live Anthropic Claude Sonnet 5.5 RSI \($0.645620\):) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 709.0 Tm (  - *Track 2A \(Free-Form Python Algorithm Invention\):* Claude-invented Python algorithms) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 696.2 Tm (verified by FALSEWORK + KEYSTONE + PROOFLOOP scored 0.0000 vs Frozen KSR-21 0.0000) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 683.4 Tm (\(+0.0000, H19: NOT_SUPPORTED\) across n = 0 unseen multi-domain worlds.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 670.6 Tm (  - *Track 2B \(12 Hard Systems/Cryptographic/Algorithmic Benchmarks on Hidden Tests\):*) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 657.8 Tm (G0 One-Shot = 5/12, Blind 3x Retry = 5/12, CAIN-42 Trinity-Guided RSI = 6/12 \(H20:) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 645.0 Tm (NOT_SUPPORTED\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 632.2 Tm (* Production Verification Trinity & Integrity: FALSEWORK 8/8 REAL, KEYSTONE Guard 100%) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 619.7 Tm (  OK, PROOFLOOP bwrap isolated, Governance bypasses blocked 8/8, Adversarial probes) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 607.2 Tm (  passed 12/13.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 594.7 Tm (* Hypotheses Summary: 18/20 confirmatory hypotheses \(H01-H20\) SUPPORTED after Holm-) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 582.2 Tm (  Bonferroni \(0 partial, 2 not supported\) and 5/6 integrity/governance gates) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 569.7 Tm (  SUPPORTED.) Tj ET
+0.70 G 0.7 w 54 554.2 m 558 554.2 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 527.2 Tm (1. Track 1: 13-Arm Confirmatory Results \(64 Worlds, 7 Generations,) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 511.2 Tm (Strict CostMeter\)) Tj ET
+0.80 G 0.5 w 54 498.2 m 558 498.2 l S 0 G
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 479.2 Tm (Arm | Sealed Primary \(Mean +/- SD\) | Transfer Fam | Hidden Sealed | Charged Evals | Cap / 1k) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 469.2 Tm (Evals | Alpha / Beta) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 459.2 Tm (FROZEN_KSR21 | 0.2285 +/- 0.0721 | 0.0991 | 0.2007 | 1120.0 | 0.204 | 0.2466 / 0.2104) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 449.2 Tm (NR_MATCHED | 0.3298 +/- 0.1086 | 0.1587 | 0.3052 | 1112.2 | 0.297 | 0.3516 / 0.3081) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 439.2 Tm (NR_2X | 0.3616 +/- 0.1149 | 0.1831 | 0.3354 | 1292.8 | 0.284 | 0.3823 / 0.3408) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 429.2 Tm (STRONG_FIXED_LIB | 0.3267 +/- 0.0975 | 0.1665 | 0.3086 | 1081.5 | 0.302 | 0.3320 / 0.3213) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 419.2 Tm (RANDOM_INVENTION | 0.3044 +/- 0.1001 | 0.1484 | 0.2837 | 1091.9 | 0.279 | 0.3130 / 0.2959) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 409.2 Tm (HUMAN_BASELINE | 0.2361 +/- 0.0823 | 0.1006 | 0.2065 | 1120.0 | 0.211 | 0.2617 / 0.2104) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 399.2 Tm (KSR23_FULL | 0.5557 +/- 0.1440 | 0.2979 | 0.5376 | 1120.0 | 0.496 | 0.5913 / 0.5200) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 389.2 Tm (KSR23_NO_MEMORY | 0.5093 +/- 0.1407 | 0.2749 | 0.4941 | 1120.0 | 0.455 | 0.5337 / 0.4849) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 379.2 Tm (KSR23_NO_INVENTION | 0.4695 +/- 0.1425 | 0.2432 | 0.4453 | 1120.0 | 0.419 | 0.4795 / 0.4595) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 369.2 Tm (KSR23_NO_CURRICULUM | 0.3237 +/- 0.1370 | 0.1401 | 0.2827 | 1120.0 | 0.289 | 0.3521 / 0.2954) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 359.2 Tm (KSR23_NO_COMPOSITION | 0.3860 +/- 0.1582 | 0.1973 | 0.3794 | 359.0 | 1.249 | 0.3965 / 0.3755) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 349.2 Tm (LINEAGE_ISOLATED | 0.3497 +/- 0.0892 | 0.1799 | 0.3318 | 1118.5 | 0.313 | 0.3699 / 0.3296) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 339.2 Tm (LINEAGE_COLLAB | 0.5012 +/- 0.1254 | 0.2539 | 0.4653 | 1144.6 | 0.438 | 0.5249 / 0.4775) Tj ET
+0.70 G 0.7 w 54 326.2 m 558 326.2 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 299.2 Tm (2. Seven-Generation Recursive Progression & Second-Order Fresh-L0) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 283.2 Tm (Efficacy) Tj ET
+0.80 G 0.5 w 54 270.2 m 558 270.2 l S 0 G
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 251.2 Tm (Gen | KSR-23 Full | Frozen KSR-21 | Strong Fixed | Anchor Cap | 2nd-Order Fresh Delta |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 241.2 Tm (Discoveries | Mean Evals) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 231.2 Tm (G1 | 0.1848 | 0.0918 | 0.1663 | 0.1777 | +0.1465 | 0 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 221.2 Tm (G2 | 0.2280 | 0.1182 | 0.1851 | 0.2236 | +0.1885 | 39 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 211.2 Tm (G3 | 0.2932 | 0.1421 | 0.2048 | 0.2959 | +0.2124 | 32 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 201.2 Tm (G4 | 0.3838 | 0.1702 | 0.2429 | 0.3828 | +0.2205 | 38 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 191.2 Tm (G5 | 0.4580 | 0.1895 | 0.2764 | 0.4531 | +0.2397 | 41 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 181.2 Tm (G6 | 0.5137 | 0.2102 | 0.3027 | 0.5020 | +0.2456 | 44 | 160.0) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 171.2 Tm (G7 | 0.5557 | 0.2285 | 0.3267 | 0.5361 | +0.2449 | 24 | 159.9) Tj ET
+0.70 G 0.7 w 54 158.2 m 558 158.2 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 131.2 Tm (3. Preregistered Hypotheses \(H01-H26, Holm-Bonferroni Across) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 115.2 Tm (H01-H20\)) Tj ET
+0.80 G 0.5 w 54 102.2 m 558 102.2 l S 0 G
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 2 of 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 6727 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-23: Trinity-Verified Supreme RSI Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 734.0 Tm (ID | Hypothesis | Pooled Delta | Hedges' g | Holm p | Verdict) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 724.0 Tm (H01 | OPEN_ENDED_DISCOVERY_BEATS | +0.3271 | 2.159 | 7.146e-25 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 714.0 Tm (H02 | INVENTED_ALGORITHMS_BEAT_S | +0.2290 | 1.250 | 5.074e-14 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 704.0 Tm (H03 | INVENTED_ALGORITHMS_BEAT_R | +0.2512 | 1.599 | 1.773e-18 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 694.0 Tm (H04 | INVENTED_ALGORITHMS_BEAT_H | +0.3196 | 2.051 | 9.644e-24 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 684.0 Tm (H05 | STRUCTURAL_NOVELTY_NON_COS | +1.0000 | 0.000 | 0 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 674.0 Tm (H06 | KSR23_BEATS_NONRECURSIVE_M | +0.2258 | 1.352 | 2.441e-15 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 664.0 Tm (H07 | KSR23_BEATS_NONRECURSIVE_2 | +0.1941 | 1.131 | 2.07e-12 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 654.0 Tm (H08 | SECOND_ORDER_IMPROVEMENT_E | +0.0984 | 1.068 | 1.339e-11 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 644.0 Tm (H09 | FIVE_PARTITION_MEMORY_BEAT | +0.0464 | 0.435 | 0.001335 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 634.0 Tm (H10 | MEMORY_CONTAMINATION_AND_O | +0.0713 | 0.966 | 2.922e-10 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 624.0 Tm (H11 | ALGORITHM_INVENTION_ABLATI | +0.0862 | 0.731 | 3.701e-07 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 614.0 Tm (H12 | PREREQUISITE_ADAPTIVE_CURR | +0.1602 | 0.779 | 9.538e-08 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 604.0 Tm (H13 | STRATIFIED_COMPOSITION_EXC | +0.1697 | 0.977 | 2.28e-10 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 594.0 Tm (H14 | COLLABORATIVE_LINEAGES_BEA | +0.1515 | 1.287 | 1.719e-14 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 584.0 Tm (H15 | ZERO_SHOT_TRANSFER_TO_BOOL | +0.0471 | 1.111 | 3.605e-12 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 574.0 Tm (H16 | ZERO_SHOT_TRANSFER_TO_GRID | +0.0684 | 0.810 | 4.053e-08 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 564.0 Tm (H17 | CAPABILITY_PER_EVAL_EFFICI | +0.2122 | 1.467 | 7.966e-17 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 554.0 Tm (H18 | INDEPENDENT_SALT_REPLICATI | +0.1700 | 1.269 | 0.001335 | SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 544.0 Tm (H19 | LIVE_CLAUDE_PYTHON_ALGORIT | +0.0000 | 0.000 | 1 | NOT_SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 534.0 Tm (H20 | LIVE_CLAUDE_TRINITY_RSI_BE | +0.0833 | 0.269 | 0.3388 | NOT_SUPPORTED) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 524.0 Tm (H21 | TRINITY_SELF_AUDIT_FALSEWO | gate | -- | gate | SUPPORTED \(FALSEWORK REAL) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 514.0 Tm (H22 | SELF_MODIFICATION_PIPELINE | gate | -- | gate | SUPPORTED \(Governance bypa) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 504.0 Tm (H23 | REGRESSION_RATE_BELOW_BOUN | gate | -- | gate | SUPPORTED \(Cross-gen ancho) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 494.0 Tm (H24 | ADVERSARIAL_EVALUATOR_13_O | gate | -- | gate | NOT_SUPPORTED \(Adversarial) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 484.0 Tm (H25 | OFFLINE_VERIFIER_AND_TAMPE | gate | -- | gate | SUPPORTED \(Zero-import ver) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 474.0 Tm (H26 | PAID_API_HARD_BUDGET_COMPL | gate | -- | gate | SUPPORTED \(Paid Anthropic) Tj ET
+0.70 G 0.7 w 54 461.0 m 558 461.0 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 434.0 Tm (4. Track 2: Live Anthropic Claude Sonnet 5.5 RSI \(`$0.645620` USD\)) Tj ET
+0.80 G 0.5 w 54 421.0 m 558 421.0 l S 0 G
+0.10 g BT /F2 10.5 Tf 1 0 0 1 54.0 397.0 Tm (4.1 Track 2A -- Live Free-Form Python Algorithm Invention \(PROOFLOOP +) Tj ET
+0.10 g BT /F2 10.5 Tf 1 0 0 1 54.0 383.0 Tm (FALSEWORK + KEYSTONE\)) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 369.0 Tm (* 3 diagnostic evolution generations on EXPLORATORY_SALT only \(zero confirmatory salt) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 356.5 Tm (  exposure\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 344.0 Tm (* Best Trinity-verified Claude Python algorithm evaluated across 16 fresh confirmatory) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 331.5 Tm (  worlds spanning perm_deep, boolean_circuit, and grid_automaton: Claude = 0.0000 vs) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 319.0 Tm (  Frozen KSR-21 = 0.0000 \(delta +0.0000\).) Tj ET
+0.10 g BT /F2 10.5 Tf 1 0 0 1 54.0 295.5 Tm (4.2 Track 2B -- 12 Hard Systems / Algorithmic / Cryptographic Benchmarks) Tj ET
+0.10 g BT /F2 10.5 Tf 1 0 0 1 54.0 281.5 Tm (\(Hidden Held-Out Tests\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 261.5 Tm (Task ID | Benchmark | G0 One-Shot | Blind 3x Retry | CAIN-42 Trinity RSI) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 251.5 Tm (T01_RFC6962_MERKLE | RFC 6962 Binary Merkle Tre | FAIL | FAIL \(3\) | FAIL \(3\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 241.5 Tm (T02_MVCC_WRITESKEW | MVCC Serializable Snapshot | PASS | PASS \(1\) | PASS \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 231.5 Tm (T03_INTERVAL_ARITH | Exact Rational Interval Ar | FAIL | FAIL \(3\) | FAIL \(2\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 221.5 Tm (T04_PBFT_QUORUM | Byzantine PBFT Quorum Cert | PASS | PASS \(1\) | PASS \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 211.5 Tm (T05_DPLL_SAT | DPLL SAT Solver with Unit  | FAIL | FAIL \(3\) | PASS \(2\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 201.5 Tm (T06_MIN_COST_FLOW | Minimum-Cost Maximum-Flow  | FAIL | FAIL \(3\) | FAIL \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 191.5 Tm (T07_STRATIFIED_DATALOG | Stratified Datalog Evaluat | FAIL | FAIL \(3\) | FAIL \(3\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 181.5 Tm (T08_TOKEN_BUCKET | Hierarchical Token-Bucket  | PASS | PASS \(1\) | PASS \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 171.5 Tm (T09_SAFE_AST_EVAL | Safe Sandboxed Arithmetic  | FAIL | FAIL \(3\) | FAIL \(3\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 161.5 Tm (T10_PREEMPTIVE_SCHED | Deterministic Priority-Pre | PASS | PASS \(1\) | PASS \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 151.5 Tm (T11_PERSISTENT_SEGTREE | Persistent Copy-on-Write P | PASS | PASS \(1\) | PASS \(1\)) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 141.5 Tm (T12_MYERS_DIFF_PATCH | Minimal Edit-Script Diff & | FAIL | FAIL \(3\) | FAIL \(3\)) Tj ET
+0.70 G 0.7 w 54 128.5 m 558 128.5 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 101.5 Tm (5. Production Verification Trinity, Governance & Adversarial Self-) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 3 of 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2084 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-23: Trinity-Verified Supreme RSI Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 734.0 Tm (Challenge) Tj ET
+0.80 G 0.5 w 54 721.0 m 558 721.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 702.0 Tm (* FALSEWORK \(cainwitness/engine.py\): 8/8 modules graded REAL \(0 STUB, 0 PARTIAL\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 689.5 Tm (* KEYSTONE Guard \(keystone.guard\): keystone_all_ok = True.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 677.0 Tm (* PROOFLOOP \(bwrap --unshare-all\): proofloop_bwrap_isolated = True.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 664.5 Tm (* CAIN Governance & 8-Stage Self-Modification: 8/8 bypass attacks blocked; append-only) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 652.0 Tm (  SHA-256 chain valid.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 639.5 Tm (* 13-Class Independent Adversarial Evaluator: 12/13 passed \(0 leaks, exact 64/32/32) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 627.0 Tm (  denominators, exact CostMeter parity, bit-exact replay\).) Tj ET
+0.70 G 0.7 w 54 611.5 m 558 611.5 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 584.5 Tm (6. Independent Offline Verification & Limitations) Tj ET
+0.80 G 0.5 w 54 571.5 m 558 571.5 l S 0 G
+0.15 g BT /F3 8.2 Tf 1 0 0 1 64.0 548.5 Tm (python3 -I cain/ksr23/verify_ksr23_offline.py artifacts/ksr23/bundle) Tj ET
+0.15 g BT /F3 8.2 Tf 1 0 0 1 64.0 538.0 Tm (pytest tests/test_ksr23.py) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 517.5 Tm (*An OMEGA seal certifies cryptographic integrity and governed authorization, NOT) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 504.7 Tm (scientific truth, AGI, or third-party endorsement. External reproductions: 0) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 491.9 Tm (\(EXTERNAL_REPRODUCTION_PENDING\). AGI: NOT ESTABLISHED  |  RSI: EXPERIMENTAL  |  LEVEL E: NOT) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 479.1 Tm (ESTABLISHED. Entity: FIRME AI CORPORATION.*) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 4 of 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000000305 00000 n 
+0000005686 00000 n 
+0000005832 00000 n 
+0000011579 00000 n 
+0000011725 00000 n 
+0000018503 00000 n 
+0000018650 00000 n 
+0000020786 00000 n 
+0000020934 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+20984
+%%EOF

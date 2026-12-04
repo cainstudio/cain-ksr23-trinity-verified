@@ -1,0 +1,17 @@
+{
+  "api_hard_cap_usd": 2.0,
+  "api_model": "claude-sonnet-5-5",
+  "confirmatory_salts": [
+    "ksr23-confirmatory-salt-alpha-2026-12-02",
+    "ksr23-confirmatory-salt-beta-2026-12-02"
+  ],
+  "exploratory_salt": "ksr23-exploratory-pilot-2026-12-02",
+  "frozen_at": "2026-12-02T11:42:31Z",
+  "hypotheses_count": 26,
+  "hypotheses_sha256": "e7cb5ea11e528761cbfeb09e802a62eb9e99cf0690654af8c17fdf68bd8aa0a2",
+  "organization": "FIRME AI CORPORATION",
+  "preregistration_md_sha256": "b37f7558cee6f403120a31609d9f6dbec927550c55542e7bca299c14017f0177",
+  "schema": "cain42.ksr23.freeze.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study": "KSR-23-TRINITY-VERIFIED-SUPREME-RSI"
+}

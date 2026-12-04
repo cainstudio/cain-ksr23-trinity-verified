@@ -1,0 +1,283 @@
+{
+  "schema": "cain42.ksr23.final-verification.v1",
+  "study": "KSR-23-TRINITY-VERIFIED-SUPREME-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "verified_at": "2026-12-02T12:41:56Z",
+  "offline_verifier": {
+    "passed": 12,
+    "total": 12,
+    "all_passed": true,
+    "checks": [
+      {
+        "check": "required_files_present",
+        "passed": true,
+        "detail": "missing=[]"
+      },
+      {
+        "check": "manifest_file_hashes_exact",
+        "passed": true,
+        "detail": "manifest=20 actual=20"
+      },
+      {
+        "check": "rfc6962_merkle_root_match",
+        "passed": true,
+        "detail": "root=3ddfd81d41d0ade0..."
+      },
+      {
+        "check": "ed25519_signature_valid",
+        "passed": true,
+        "detail": "pubkey=d99e1e16da36a379..."
+      },
+      {
+        "check": "preregistration_freeze_match",
+        "passed": true,
+        "detail": "hyp_sha=e7cb5ea11e528761..."
+      },
+      {
+        "check": "semantic_arm_means_recomputed",
+        "passed": true,
+        "detail": "n_rows=64"
+      },
+      {
+        "check": "semantic_hypotheses_recomputed",
+        "passed": true,
+        "detail": "verified H01/H02/H06/H07/H08 from raw rows"
+      },
+      {
+        "check": "status_and_budget_integrity",
+        "passed": true,
+        "detail": "api_usd=0.64562"
+      },
+      {
+        "check": "trinity_self_audit_verified",
+        "passed": true,
+        "detail": "falsework_real=8/8"
+      },
+      {
+        "check": "algorithm_registry_novelty_verified",
+        "passed": true,
+        "detail": "admitted=5 cosmetic=0"
+      },
+      {
+        "check": "negative_results_preserved",
+        "passed": true,
+        "detail": "negatives=4"
+      },
+      {
+        "check": "strict_budget_ceiling_all_rows",
+        "passed": true,
+        "detail": "checked 64 rows"
+      }
+    ]
+  },
+  "tamper_suite": {
+    "schema": "cain42.ksr23.tamper-report.v1",
+    "total_mutations": 12,
+    "rejected": 12,
+    "all_rejected": true,
+    "results": [
+      {
+        "mutation": "M01_RAW_REPORT_PRIMARY",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact"
+        ]
+      },
+      {
+        "mutation": "M02_RAW_RESULTS_ROW",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "semantic_arm_means_recomputed",
+          "semantic_hypotheses_recomputed"
+        ]
+      },
+      {
+        "mutation": "M03_RAW_HYP_FREEZE",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "preregistration_freeze_match"
+        ]
+      },
+      {
+        "mutation": "M04_RAW_COST_LEDGER",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "status_and_budget_integrity"
+        ]
+      },
+      {
+        "mutation": "M05_RAW_SIGNATURE_FLIP",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "ed25519_signature_valid"
+        ]
+      },
+      {
+        "mutation": "M06_RAW_MERKLE_CORRUPT",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "rfc6962_merkle_root_match",
+          "ed25519_signature_valid"
+        ]
+      },
+      {
+        "mutation": "M07_RESIGNED_FAKE_MEAN",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "semantic_arm_means_recomputed"
+        ]
+      },
+      {
+        "mutation": "M08_RESIGNED_FAKE_H01_DIFF",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "semantic_hypotheses_recomputed"
+        ]
+      },
+      {
+        "mutation": "M09_RESIGNED_FAKE_STATUS_AGI",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "status_and_budget_integrity"
+        ]
+      },
+      {
+        "mutation": "M10_RESIGNED_FAKE_EXT_REPRO",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "status_and_budget_integrity"
+        ]
+      },
+      {
+        "mutation": "M11_RESIGNED_TRINITY_FAIL",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "trinity_self_audit_verified"
+        ]
+      },
+      {
+        "mutation": "M12_RESIGNED_DELETE_NEGATIVES",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "required_files_present"
+        ]
+      }
+    ]
+  },
+  "trinity_self_audit": {
+    "schema": "cain42.ksr23.trinity-self-audit.v1",
+    "files_audited": 8,
+    "falsework_real_count": 8,
+    "falsework_all_real": true,
+    "keystone_all_ok": true,
+    "proofloop_bwrap_isolated": true,
+    "trinity_self_audit_passed": true,
+    "files": [
+      {
+        "file": "cain/ksr23/__init__.py",
+        "bytes": 876,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/engine.py",
+        "bytes": 31210,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/live_claude_rsi.py",
+        "bytes": 38792,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/prereg.py",
+        "bytes": 13731,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/run.py",
+        "bytes": 59427,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 1,
+        "falsework_findings": [
+          {
+            "check": "rng_fabrication",
+            "severity": "LOW",
+            "file": "cain/ksr23/run.py",
+            "line": 63,
+            "detail": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+            "snippet": "boots = rng.choice(arr, size=(n_boot, n), replace=True).mean(axis=1)"
+          }
+        ],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/substrate.py",
+        "bytes": 17547,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/trinity.py",
+        "bytes": 4701,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      },
+      {
+        "file": "cain/ksr23/verify_ksr23_offline.py",
+        "bytes": 7603,
+        "falsework_grade": "REAL",
+        "falsework_findings_count": 0,
+        "falsework_findings": [],
+        "keystone_ok": true,
+        "keystone_reasons": []
+      }
+    ]
+  },
+  "hypotheses_summary": {
+    "total": 26,
+    "confirmatory_total": 20,
+    "confirmatory_supported": 18,
+    "confirmatory_partial": 0,
+    "confirmatory_not_supported": 2,
+    "integrity_supported": 5
+  }
+}

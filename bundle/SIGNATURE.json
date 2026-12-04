@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+  "merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "pubkey_hex": "d99e1e16da36a379592961d2719dbc46e751bcf27453b0d6e8f0ba7089589b73",
+  "signature_hex": "8f4b53cf81b67092ab6caf2def769e1b2fdb1d46a001fb3cea9e51040a583a5a5c4ca9c5ef68a4e2b7e8fb0a4cd3c63edb57fed6c85c3d38f79e9573fa712307"
+}

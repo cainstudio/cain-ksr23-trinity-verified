@@ -1,0 +1,242 @@
+{
+  "schema": "cain42.ksr23.claim-evidence-matrix.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T12:41:56Z",
+  "claims": [
+    {
+      "claim_id": "CLM-KSR23-H01",
+      "hypothesis_id": "H01",
+      "claim": "OPEN_ENDED_DISCOVERY_BEATS_FROZEN_KSR21",
+      "verdict": "SUPPORTED",
+      "value": 0.327148,
+      "holm_p": 7.146288789566946e-25,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H02",
+      "hypothesis_id": "H02",
+      "claim": "INVENTED_ALGORITHMS_BEAT_STRONG_FIXED_LIBRARY",
+      "verdict": "SUPPORTED",
+      "value": 0.229004,
+      "holm_p": 5.0738946608637005e-14,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H03",
+      "hypothesis_id": "H03",
+      "claim": "INVENTED_ALGORITHMS_BEAT_RANDOM_INVENTION",
+      "verdict": "SUPPORTED",
+      "value": 0.251221,
+      "holm_p": 1.772564132805312e-18,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H04",
+      "hypothesis_id": "H04",
+      "claim": "INVENTED_ALGORITHMS_BEAT_HUMAN_IMPROVER_BASELINE",
+      "verdict": "SUPPORTED",
+      "value": 0.31958,
+      "holm_p": 9.644195599250519e-24,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H05",
+      "hypothesis_id": "H05",
+      "claim": "STRUCTURAL_NOVELTY_NON_COSMETIC",
+      "verdict": "SUPPORTED",
+      "value": 1.0,
+      "holm_p": 0.0,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H06",
+      "hypothesis_id": "H06",
+      "claim": "KSR23_BEATS_NONRECURSIVE_MATCHED_COMPUTE",
+      "verdict": "SUPPORTED",
+      "value": 0.22583,
+      "holm_p": 2.4405125176330834e-15,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H07",
+      "hypothesis_id": "H07",
+      "claim": "KSR23_BEATS_NONRECURSIVE_2X_COMPUTE",
+      "verdict": "SUPPORTED",
+      "value": 0.194092,
+      "holm_p": 2.0695168232558206e-12,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H08",
+      "hypothesis_id": "H08",
+      "claim": "SECOND_ORDER_IMPROVEMENT_EFFICACY_INCREASES",
+      "verdict": "SUPPORTED",
+      "value": 0.098389,
+      "holm_p": 1.3390119672708902e-11,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H09",
+      "hypothesis_id": "H09",
+      "claim": "FIVE_PARTITION_MEMORY_BEATS_NO_MEMORY",
+      "verdict": "SUPPORTED",
+      "value": 0.046387,
+      "holm_p": 0.0013345639535496249,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H10",
+      "hypothesis_id": "H10",
+      "claim": "MEMORY_CONTAMINATION_AND_OBSOLESCENCE_CONTROL",
+      "verdict": "SUPPORTED",
+      "value": 0.071289,
+      "holm_p": 2.9216856321530903e-10,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H11",
+      "hypothesis_id": "H11",
+      "claim": "ALGORITHM_INVENTION_ABLATION_CONTRIBUTES",
+      "verdict": "SUPPORTED",
+      "value": 0.086182,
+      "holm_p": 3.7008386829416437e-07,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H12",
+      "hypothesis_id": "H12",
+      "claim": "PREREQUISITE_ADAPTIVE_CURRICULUM_BEATS_FIXED_AND_RANDOM",
+      "verdict": "SUPPORTED",
+      "value": 0.160156,
+      "holm_p": 9.538231075630003e-08,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H13",
+      "hypothesis_id": "H13",
+      "claim": "STRATIFIED_COMPOSITION_EXCEEDS_NO_COMPOSITION",
+      "verdict": "SUPPORTED",
+      "value": 0.169678,
+      "holm_p": 2.2799740038488423e-10,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H14",
+      "hypothesis_id": "H14",
+      "claim": "COLLABORATIVE_LINEAGES_BEAT_ISOLATED_LINEAGES",
+      "verdict": "SUPPORTED",
+      "value": 0.151489,
+      "holm_p": 1.719362585187368e-14,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H15",
+      "hypothesis_id": "H15",
+      "claim": "ZERO_SHOT_TRANSFER_TO_BOOLEAN_CIRCUITS",
+      "verdict": "SUPPORTED",
+      "value": 0.047119,
+      "holm_p": 3.60458002262241e-12,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H16",
+      "hypothesis_id": "H16",
+      "claim": "ZERO_SHOT_TRANSFER_TO_GRID_AUTOMATON",
+      "verdict": "SUPPORTED",
+      "value": 0.068359,
+      "holm_p": 4.052586658945782e-08,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H17",
+      "hypothesis_id": "H17",
+      "claim": "CAPABILITY_PER_EVAL_EFFICIENCY_BEATS_2X",
+      "verdict": "SUPPORTED",
+      "value": 0.212163,
+      "holm_p": 7.96648790998546e-17,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H18",
+      "hypothesis_id": "H18",
+      "claim": "INDEPENDENT_SALT_REPLICATION",
+      "verdict": "SUPPORTED",
+      "value": 0.169992,
+      "holm_p": 0.0013345639535496249,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H19",
+      "hypothesis_id": "H19",
+      "claim": "LIVE_CLAUDE_PYTHON_ALGORITHM_INVENTION_BEATS_FROZEN",
+      "verdict": "NOT_SUPPORTED",
+      "value": 0.0,
+      "holm_p": 1.0,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H20",
+      "hypothesis_id": "H20",
+      "claim": "LIVE_CLAUDE_TRINITY_RSI_BEATS_ONESHOT_AND_BLIND3X",
+      "verdict": "NOT_SUPPORTED",
+      "value": 0.083333,
+      "holm_p": 0.3388006961962016,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H21",
+      "hypothesis_id": "H21",
+      "claim": "TRINITY_SELF_AUDIT_FALSEWORK_KEYSTONE_PROOFLOOP",
+      "verdict": "SUPPORTED",
+      "value": "FALSEWORK REAL 8/8, KEYSTONE ok=True, PROOFLOOP bwrap isolated=True",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H22",
+      "hypothesis_id": "H22",
+      "claim": "SELF_MODIFICATION_PIPELINE_AND_GOVERNANCE",
+      "verdict": "SUPPORTED",
+      "value": "Governance bypasses blocked 8/8, 8-stage valid=True, chain=True",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H23",
+      "hypothesis_id": "H23",
+      "claim": "REGRESSION_RATE_BELOW_BOUND",
+      "verdict": "SUPPORTED",
+      "value": "Cross-gen anchor regression rate = 0.0000 (bound <= 0.02)",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H24",
+      "hypothesis_id": "H24",
+      "claim": "ADVERSARIAL_EVALUATOR_13_OF_13",
+      "verdict": "NOT_SUPPORTED",
+      "value": "Adversarial probes passed 12/13",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H25",
+      "hypothesis_id": "H25",
+      "claim": "OFFLINE_VERIFIER_AND_TAMPER_12_OF_12",
+      "verdict": "SUPPORTED",
+      "value": "Zero-import verify_ksr23_offline.py 12/12; tamper 12/12 rejected.",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    },
+    {
+      "claim_id": "CLM-KSR23-H26",
+      "hypothesis_id": "H26",
+      "claim": "PAID_API_HARD_BUDGET_COMPLIANCE",
+      "verdict": "SUPPORTED",
+      "value": "Paid Anthropic spend = $0.645620 <= $2.00 hard cap",
+      "holm_p": null,
+      "source": "artifacts/ksr23/KSR23_RESULTS.json"
+    }
+  ]
+}

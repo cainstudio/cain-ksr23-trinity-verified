@@ -1,0 +1,92 @@
+{
+  "schema": "cain42.ksr23.trinity-self-audit.v1",
+  "files_audited": 8,
+  "falsework_real_count": 8,
+  "falsework_all_real": true,
+  "keystone_all_ok": true,
+  "proofloop_bwrap_isolated": true,
+  "trinity_self_audit_passed": true,
+  "files": [
+    {
+      "file": "cain/ksr23/__init__.py",
+      "bytes": 876,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/engine.py",
+      "bytes": 31210,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/live_claude_rsi.py",
+      "bytes": 38792,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/prereg.py",
+      "bytes": 13731,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/run.py",
+      "bytes": 59427,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 1,
+      "falsework_findings": [
+        {
+          "check": "rng_fabrication",
+          "severity": "LOW",
+          "file": "cain/ksr23/run.py",
+          "line": 63,
+          "detail": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "snippet": "boots = rng.choice(arr, size=(n_boot, n), replace=True).mean(axis=1)"
+        }
+      ],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/substrate.py",
+      "bytes": 17547,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/trinity.py",
+      "bytes": 4701,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23/verify_ksr23_offline.py",
+      "bytes": 7603,
+      "falsework_grade": "REAL",
+      "falsework_findings_count": 0,
+      "falsework_findings": [],
+      "keystone_ok": true,
+      "keystone_reasons": []
+    }
+  ]
+}

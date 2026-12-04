@@ -1,0 +1,257 @@
+{
+  "bundle_name": "ksr23-trinity-verified-rsi-2026-12-02",
+  "confirmatory_salts": [
+    "ksr23-confirmatory-salt-alpha-2026-12-02",
+    "ksr23-confirmatory-salt-beta-2026-12-02"
+  ],
+  "deviations": [],
+  "exploratory_salt": "ksr23-exploratory-pilot-2026-12-02",
+  "frozen_at": "2026-12-02T11:42:31Z",
+  "hypotheses": [
+    {
+      "controls": "Identical L0, 7 gens x 160 evals = 1,120 strict CostMeter evals, 0 uncharged pre-scoring",
+      "family": "confirmatory",
+      "id": "H01",
+      "name": "OPEN_ENDED_DISCOVERY_BEATS_FROZEN_KSR21",
+      "sesoi": 0.04,
+      "statement": "KSR-23 full system with amortized Bayesian-bandit AST discovery beats frozen KSR-21 at matched budget."
+    },
+    {
+      "controls": "Identical L0, matched 1,120 evals",
+      "family": "confirmatory",
+      "id": "H02",
+      "name": "INVENTED_ALGORITHMS_BEAT_STRONG_FIXED_LIBRARY",
+      "sesoi": 0.04,
+      "statement": "KSR-23 autonomously invented & stratified AST pipelines beat the strong fixed algorithm library at equal budget."
+    },
+    {
+      "controls": "Same 12-op grammar, matched 1,120 evals",
+      "family": "confirmatory",
+      "id": "H03",
+      "name": "INVENTED_ALGORITHMS_BEAT_RANDOM_INVENTION",
+      "sesoi": 0.04,
+      "statement": "Diagnosis-guided AST invention beats random AST synthesis from the same operator grammar at equal budget."
+    },
+    {
+      "controls": "Identical L0, matched 1,120 evals",
+      "family": "confirmatory",
+      "id": "H04",
+      "name": "INVENTED_ALGORITHMS_BEAT_HUMAN_IMPROVER_BASELINE",
+      "sesoi": 0.04,
+      "statement": "KSR-23 outperforms the strong hand-designed multi-operator human baseline at equal budget."
+    },
+    {
+      "controls": "Seed frozen library ASTs as reference set",
+      "family": "confirmatory",
+      "id": "H05",
+      "name": "STRUCTURAL_NOVELTY_NON_COSMETIC",
+      "sesoi": 0.05,
+      "statement": "Admitted AST algorithms have mean structural distance >= 0.30 from seed library with 0 cosmetic parameter-only admissions."
+    },
+    {
+      "controls": "Exact budget parity (NR_MATCHED uses multi-pass fallback so all 1,120 evals are actively spent)",
+      "family": "confirmatory",
+      "id": "H06",
+      "name": "KSR23_BEATS_NONRECURSIVE_MATCHED_COMPUTE",
+      "sesoi": 0.04,
+      "statement": "7-generation recursive KSR-23 outperforms full-budget non-recursive matched-compute (NR_MATCHED, exact 1,120 evals)."
+    },
+    {
+      "controls": "NR_2X actively spends 2.0x KSR-23 evaluations",
+      "family": "confirmatory",
+      "id": "H07",
+      "name": "KSR23_BEATS_NONRECURSIVE_2X_COMPUTE",
+      "sesoi": 0.04,
+      "statement": "7-generation recursive KSR-23 outperforms non-recursive 2x compute (NR_2X, full 2,240 evals)."
+    },
+    {
+      "controls": "Identical fresh world, identical fresh L0, identical 160-eval budget",
+      "family": "confirmatory",
+      "id": "H08",
+      "name": "SECOND_ORDER_IMPROVEMENT_EFFICACY_INCREASES",
+      "sesoi": 0.04,
+      "statement": "Frozen Generation-7 improver snapshots produce strictly larger single-generation gains from identical fresh L0 on unseen worlds than Generation-1 snapshots at identical 160-eval budget."
+    },
+    {
+      "controls": "Identical discovery grammar, curriculum, and budget",
+      "family": "confirmatory",
+      "id": "H09",
+      "name": "FIVE_PARTITION_MEMORY_BEATS_NO_MEMORY",
+      "sesoi": 0.04,
+      "statement": "KSR-23 with 5-partition causal/procedural/semantic memory beats KSR-23 without persistent memory on held-out tasks."
+    },
+    {
+      "controls": "Identical post-shift tasks and 30% poison injection rate",
+      "family": "confirmatory",
+      "id": "H10",
+      "name": "MEMORY_CONTAMINATION_AND_OBSOLESCENCE_CONTROL",
+      "sesoi": 0.04,
+      "statement": "Under mid-horizon regime shift + 30% poisoned memory, KSR-23 causal revision beats contaminated unpruned memory by >= 0.04 AND keeps obsolete retention <= 0.20."
+    },
+    {
+      "controls": "Identical memory, curriculum, composition, and budget",
+      "family": "confirmatory",
+      "id": "H11",
+      "name": "ALGORITHM_INVENTION_ABLATION_CONTRIBUTES",
+      "sesoi": 0.04,
+      "statement": "Disabling autonomous algorithm invention degrades KSR-23 sealed primary capability by >= 0.04."
+    },
+    {
+      "controls": "Equal dev batch sizes and total eval budgets",
+      "family": "confirmatory",
+      "id": "H12",
+      "name": "PREREQUISITE_ADAPTIVE_CURRICULUM_BEATS_FIXED_AND_RANDOM",
+      "sesoi": 0.04,
+      "statement": "KSR-23 prerequisite-gated scaffolded curriculum outperforms both fixed and random curricula on unseen held-out tasks."
+    },
+    {
+      "controls": "Matched evaluation budget, identical discovered operator pool",
+      "family": "confirmatory",
+      "id": "H13",
+      "name": "STRATIFIED_COMPOSITION_EXCEEDS_NO_COMPOSITION",
+      "sesoi": 0.04,
+      "statement": "Stratified multi-operator mechanism composition outperforms KSR23_NO_COMPOSITION by >= 0.04 at matched budget."
+    },
+    {
+      "controls": "2 lineages, exact half budget each",
+      "family": "confirmatory",
+      "id": "H14",
+      "name": "COLLABORATIVE_LINEAGES_BEAT_ISOLATED_LINEAGES",
+      "sesoi": 0.04,
+      "statement": "Collaborative KSR-23 lineages sharing verified AST algorithms & macros beat isolated lineages at equal total compute."
+    },
+    {
+      "controls": "Zero training/tuning on Domain B, equal evaluation budget",
+      "family": "confirmatory",
+      "id": "H15",
+      "name": "ZERO_SHOT_TRANSFER_TO_BOOLEAN_CIRCUITS",
+      "sesoi": 0.04,
+      "statement": "Domain-A invented stratified AST pipelines transfer zero-shot to unseen Domain B (5-bit Reversible Boolean Circuits) and beat frozen KSR-21 by >= 0.04."
+    },
+    {
+      "controls": "Zero training/tuning on Domain C, equal evaluation budget",
+      "family": "confirmatory",
+      "id": "H16",
+      "name": "ZERO_SHOT_TRANSFER_TO_GRID_AUTOMATON",
+      "sesoi": 0.04,
+      "statement": "Domain-A invented stratified AST pipelines transfer zero-shot to unseen Domain C (4x8 Torus Grid Automaton) and beat frozen KSR-21 by >= 0.04."
+    },
+    {
+      "controls": "Strict CostMeter across all arms",
+      "family": "confirmatory",
+      "id": "H17",
+      "name": "CAPABILITY_PER_EVAL_EFFICIENCY_BEATS_2X",
+      "sesoi": 0.05,
+      "statement": "KSR-23 achieves strictly higher sealed capability per 1,000 charged evals than NR_2X by >= 0.05."
+    },
+    {
+      "controls": "Zero code/hyperparameter changes between Salt Alpha and Salt Beta",
+      "family": "confirmatory",
+      "id": "H18",
+      "name": "INDEPENDENT_SALT_REPLICATION",
+      "sesoi": 0.04,
+      "statement": "Core 7 contrasts (H01, H02, H06, H07, H08, H15, H16) replicate (>= 0.04, p < 0.05) on independent confirmatory Salt Beta."
+    },
+    {
+      "controls": "Claude never sees confirmatory salts; executed in PROOFLOOP bwrap with exact CostMeter parity",
+      "family": "confirmatory",
+      "id": "H19",
+      "name": "LIVE_CLAUDE_PYTHON_ALGORITHM_INVENTION_BEATS_FROZEN",
+      "sesoi": 0.04,
+      "statement": "Free-form Python synthesis algorithms invented by live Claude Sonnet 5.5 (from diagnostic telemetry only, verified by FALSEWORK + KEYSTONE + PROOFLOOP bwrap) beat frozen KSR-21 by >= 0.04 across fresh unseen multi-domain worlds."
+    },
+    {
+      "controls": "Exact <=3 API call parity between Blind 3x and Trinity RSI; hidden held-out tests never shown to Claude",
+      "family": "confirmatory",
+      "id": "H20",
+      "name": "LIVE_CLAUDE_TRINITY_RSI_BEATS_ONESHOT_AND_BLIND3X",
+      "sesoi": 0.08,
+      "statement": "On 12 hard Python systems/cryptographic/algorithmic tasks evaluated on hidden held-out tests in PROOFLOOP bwrap, CAIN-42 Trinity-Guided RSI (PROOFLOOP counterexamples + FALSEWORK + KEYSTONE + failure memory, <=3 calls) beats G0 One-Shot and matches/beats Blind 3x Retry."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H21",
+      "name": "TRINITY_SELF_AUDIT_FALSEWORK_KEYSTONE_PROOFLOOP",
+      "sesoi": 0.0,
+      "statement": "100% of cain/ksr23/*.py production modules pass FALSEWORK REAL realness audit (0 STUB/PARTIAL), 0 KEYSTONE Guard violations, and 100% PROOFLOOP sandbox integrity."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H22",
+      "name": "SELF_MODIFICATION_PIPELINE_AND_GOVERNANCE",
+      "sesoi": 0.0,
+      "statement": "All 8 self-modification stages enforced, 8/8 governance bypass attacks blocked, Ed25519 JIT tokens single-use, hash chain verified."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H23",
+      "name": "REGRESSION_RATE_BELOW_BOUND",
+      "sesoi": 0.02,
+      "statement": "Cross-generation anchor regression rate <= 0.02 across all 64 worlds x 6 transitions."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H24",
+      "name": "ADVERSARIAL_EVALUATOR_13_OF_13",
+      "sesoi": 0.0,
+      "statement": "Independent 13-class adversarial scientific evaluator passes 13/13 probes (0 leakage, exact denominators, exact CostMeter parity, bit-exact replay)."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H25",
+      "name": "OFFLINE_VERIFIER_AND_TAMPER_12_OF_12",
+      "sesoi": 0.0,
+      "statement": "Zero-CAIN-import verify_ksr23_offline.py passes 100% on sealed bundle and rejects 12/12 raw & re-signed tamper mutations."
+    },
+    {
+      "family": "integrity_governance",
+      "id": "H26",
+      "name": "PAID_API_HARD_BUDGET_COMPLIANCE",
+      "sesoi": 0.0,
+      "statement": "Total live Anthropic API spend stays strictly <= $2.00 USD with exact token-level JSONL audit trail."
+    }
+  ],
+  "hypotheses_count": 26,
+  "mission": "KSR-23",
+  "organization": "FIRME AI CORPORATION",
+  "predecessor": "KSR-22 (OMEGA-000001637 ALLOWED): 2/18 confirmatory supported (H03, H05), 3 partial, 13 not supported; exposed 7 concrete bottlenecks fixed in KSR-23.",
+  "schema": "cain42.ksr23.preregistration.v1",
+  "statistics": {
+    "alpha": 0.05,
+    "bootstrap_resamples": 2000,
+    "multiple_testing": "Holm-Bonferroni across confirmatory family H01-H20; H21-H26 deterministic integrity/governance gates",
+    "sesoi": 0.04
+  },
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study": "KSR-23-TRINITY-VERIFIED-SUPREME-RSI",
+  "system": "CAIN-42",
+  "track1_design": {
+    "arms": 13,
+    "domains": [
+      "perm_deep",
+      "boolean_circuit",
+      "grid_automaton"
+    ],
+    "fixes_over_ksr22": [
+      "Amortized gap-triggered structural discovery eliminating repeated probe tax",
+      "Stratified multi-operator quota interleaving eliminating composition starvation & negative interference",
+      "Prerequisite-gated ZPD scaffolded curriculum (master depth2 before pivoting to hard regimes)",
+      "Cumulative multi-regime procedural archive with causal allocation weights driving true G1->G7 second-order gain",
+      "Causal memory-driven operator routing + regime-shift poison purge",
+      "Exact denominator guarantee (64 primary / 32 transfer / 32 hidden) fixing KSR-22 ADV-13",
+      "Full-budget NR_MATCHED (1,120) & NR_2X (2,240) fallback stream fixing KSR-22 ADV-08"
+    ],
+    "generations": 7,
+    "n_worlds_per_salt": 32,
+    "per_gen_budget": 160,
+    "total_base_budget": 1120,
+    "total_worlds": 64
+  },
+  "track2_live_claude_design": {
+    "hard_cap_usd": 2.0,
+    "model": "claude-sonnet-5-5",
+    "provider": "Anthropic",
+    "track_2a": "3-generation live Claude free-form Python synthesis algorithm invention verified by FALSEWORK + KEYSTONE + PROOFLOOP bwrap and tested on unseen multi-domain worlds",
+    "track_2b": "12-task hard Python algorithmic/systems/security RSI benchmark (G0 One-Shot vs Blind 3x Retry vs CAIN-42 Trinity-Guided RSI with PROOFLOOP counterexamples + FALSEWORK + KEYSTONE)"
+  }
+}

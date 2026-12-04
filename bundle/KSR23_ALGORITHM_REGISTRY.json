@@ -1,0 +1,184 @@
+{
+  "schema": "cain42.ksr23.algorithm-registry.v1",
+  "generated_at": "2026-12-02T12:26:50Z",
+  "total_registered": 7,
+  "admitted_count": 5,
+  "rejected_count": 1,
+  "mean_structural_distance_admitted": 1.0,
+  "cosmetic_admissions": 0,
+  "distinct_lineages": 3,
+  "algorithms": [
+    {
+      "algorithm_id": "seed_ksr21_frozen",
+      "version": 1,
+      "ast_hash": "162ecd8474618f1086152cecfcec9d8e3ad61958855f297c061b6be04b0cf8fd",
+      "source_hash": "1b818329d225a31646250dd883c47a3a35ab2cc63715ac3d8b395b5ed26895d2",
+      "lineage": "ksr21_frozen",
+      "intended_capability": "depth2",
+      "operator_signature": "OP_TWO_SIDED_QUOTIENT|TF_IDENTITY",
+      "structural_distance_from_seeds": 0.0,
+      "admission_status": "SEED_BASELINE",
+      "ast": {
+        "primary_ops": [
+          "OP_TWO_SIDED_QUOTIENT"
+        ],
+        "combinators": [
+          "TF_IDENTITY"
+        ],
+        "scoring_mode": "SCORE_FREQ_SUPPORT",
+        "admission_policy": "ADM_GREEDY_MARGINAL"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g3_conj_0002",
+      "version": 3,
+      "ast_hash": "14e3c3c068d00d6db404c43e10de718f4bc721dfdda391b4f43ff3d132d42f8b",
+      "source_hash": "e424e13c051a10945e27049ecdcf06c5c767e2b10c6a23857195bb221ea4bb82",
+      "lineage": "diagnosis:conjugate->g3",
+      "intended_capability": "conjugate",
+      "operator_signature": "OP_CONJUGATE_GEN|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.166667,
+      "dev_gain": 0.666667,
+      "evals": 4,
+      "admission_status": "ADMITTED",
+      "ast": {
+        "primary_ops": [
+          "OP_CONJUGATE_GEN"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g4_conj_0003",
+      "version": 4,
+      "ast_hash": "ccc1ae9b81083f35b32000d7f8af696b16155277d676bd369ec608c1e94e6839",
+      "source_hash": "4eebe4986d77424b255c1f2400cb5c54b0533c87cf0e56a812ae3fbc6822ac38",
+      "lineage": "diagnosis:conjugate->g4",
+      "intended_capability": "conjugate",
+      "operator_signature": "OP_CYCLE_ALIGN|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.0,
+      "dev_gain": 0.0,
+      "evals": 0,
+      "admission_status": "REJECTED",
+      "ast": {
+        "primary_ops": [
+          "OP_CYCLE_ALIGN"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g6_inve_0005",
+      "version": 6,
+      "ast_hash": "e973d521af40bc853528784bcb6ffdff872998477f7cbc90e26f542d522357e1",
+      "source_hash": "0d8d857d4136df045a06b6a1eed0aa65b7793816cb3f465856737ddc4075d8e8",
+      "lineage": "diagnosis:inverse_commutator->g6",
+      "intended_capability": "inverse_commutator",
+      "operator_signature": "OP_INVERSE_GEN+OP_POWER_GEN|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.266667,
+      "dev_gain": 0.333333,
+      "evals": 8,
+      "admission_status": "ADMITTED",
+      "ast": {
+        "primary_ops": [
+          "OP_INVERSE_GEN",
+          "OP_POWER_GEN"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g5_dept_0004",
+      "version": 5,
+      "ast_hash": "1c2ad192960228e65475e859a7a5d00aaf4d7a64d5e4d7244949572127aeaf53",
+      "source_hash": "eef88239bad8585612eecca5a5d8a3287698da3258a3625ef9714186e25583bb",
+      "lineage": "diagnosis:depth3_chain->g5",
+      "intended_capability": "depth3_chain",
+      "operator_signature": "OP_MEET_IN_MIDDLE|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.6,
+      "dev_gain": 0.533333,
+      "evals": 14,
+      "admission_status": "ADMITTED",
+      "ast": {
+        "primary_ops": [
+          "OP_MEET_IN_MIDDLE"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g7_dept_0005",
+      "version": 7,
+      "ast_hash": "7ec608ca4297d86c9e7a6f5ded2f58bb0b2929e2b8d00423d672cea2800650a2",
+      "source_hash": "b34ea4307470ede9c78a0584d46660ef48fc31c5df99ac17cc2d3d935eecc8f5",
+      "lineage": "diagnosis:depth3_chain->g7",
+      "intended_capability": "depth3_chain",
+      "operator_signature": "OP_ITERATIVE_PEEL|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.083333,
+      "dev_gain": 0.333333,
+      "evals": 14,
+      "admission_status": "ADMITTED",
+      "ast": {
+        "primary_ops": [
+          "OP_ITERATIVE_PEEL"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    },
+    {
+      "algorithm_id": "ksr23_inv_g6_inve_0005",
+      "version": 6,
+      "ast_hash": "8dddf970016d4a153c6e7ae093de76b881818c56a7428602d5e1ca5a7cb754b9",
+      "source_hash": "706ef7fb5d2ac00438e4111ddfd1b0d7ccbe4aef2a286c716a8cc7965890edf7",
+      "lineage": "diagnosis:inverse_commutator->g6",
+      "intended_capability": "inverse_commutator",
+      "operator_signature": "OP_COMMUTATOR_GEN|TF_STRATIFIED_MERGE>TF_RESIDUAL_REFINE",
+      "structural_distance_from_seeds": 1.0,
+      "val_gain": 0.133333,
+      "dev_gain": 0.066667,
+      "evals": 2,
+      "admission_status": "ADMITTED",
+      "ast": {
+        "primary_ops": [
+          "OP_COMMUTATOR_GEN"
+        ],
+        "combinators": [
+          "TF_STRATIFIED_MERGE",
+          "TF_RESIDUAL_REFINE"
+        ],
+        "scoring_mode": "SCORE_STRATIFIED_CAUSAL_DIVERSE",
+        "admission_policy": "ADM_DIVERSE_PARETO"
+      }
+    }
+  ]
+}
